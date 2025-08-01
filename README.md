@@ -1,1 +1,2 @@
-# git-practice-task
+Self intro 
+Ezy branching of files in git
